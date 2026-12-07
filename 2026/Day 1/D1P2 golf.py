@@ -1,0 +1,1 @@
+import collections as c,math;print(math.prod(int(x)for x,_ in c.Counter(open("2026/Day 1/i.txt").read().splitlines()).most_common()[-3:]))
